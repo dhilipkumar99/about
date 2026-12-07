@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Dhilip Kumar — Projects</title>
-  <meta name="description" content="Websites and tools built by Dhilip Kumar." />
+  <title>Dhilip Raman, bioinformatics researcher</title>
+  <meta name="description" content="Dhilip Raman is a bioinformatics researcher with 7+ years of experience in code development and neuroscience research." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -24,14 +24,14 @@
 
   <header class="wrap masthead" id="top">
     <nav class="nav nav--left" aria-label="Primary">
+      <a href="#about">about</a>
       <a href="#work">portfolio</a>
-      <a href="#featured">featured</a>
       <a href="#toolbox">toolbox</a>
     </nav>
 
     <a class="logo" href="#top" aria-label="Home">
       <span class="logo__name" data-bind="firstName"></span>
-      <span class="logo__role">.<span data-bind="role"></span>.</span>
+      <span class="logo__role">bioinformatics<br />researcher</span>
     </a>
 
     <nav class="nav nav--right" aria-label="Secondary">
@@ -42,8 +42,39 @@
   </header>
 
   <main class="wrap">
-    <!-- Header square: featured project -->
-    <section id="featured" aria-label="Featured project"></section>
+    <section id="about" class="hero" aria-label="About">
+      <div class="hero__panel">
+        <div class="card">
+          <div class="card__body">
+            <div class="card__icon">
+              <!-- neuron -->
+              <svg viewBox="0 0 84 60" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 21C21 14 18 11 13 4M19 12L22 3M15.5 26C10 23 7 22 2 23M9 22.5L4 15M17 35C12 39 10 43 8 51M11 42L3 43M25 38C25 45 24 50 27 57M30 23C33 18 34 14 33 8"/>
+                <circle cx="24" cy="29" r="9"/><circle cx="24" cy="29" r="2.6" fill="currentColor" stroke="none"/>
+                <path d="M33 30H38M62 30H66C71 30 72 23 79 20M66 30C71 30 73 31 80 31M66 30C71 30 72 38 78 42"/>
+                <rect x="38" y="26.5" width="10" height="7" rx="3.5"/><rect x="52" y="26.5" width="10" height="7" rx="3.5"/><path d="M48 30h4"/>
+                <g fill="currentColor" stroke="none"><circle cx="80" cy="19.5" r="2.5"/><circle cx="81" cy="31" r="2.5"/><circle cx="79" cy="42.5" r="2.5"/></g>
+              </svg>
+            </div>
+            <p class="card__title">Bioinformatics researcher</p>
+            <p class="card__paragraph">Experienced in code development and neuroscience research.</p>
+          </div>
+          <div class="card__ribbon">
+            <span class="card__ribbon-label">7+ <small>years</small></span>
+          </div>
+        </div>
+
+        <div class="hero__intro">
+          <h1 class="hero__name">Dhilip<br />Raman</h1>
+          <p class="hero__lead">I build interactive tools for exploring genes, proteins, drugs and the brain.</p>
+        </div>
+      </div>
+
+      <div class="hero__ribbon">
+        <span class="readout" id="readout">See my projects</span>
+        <nav class="train" id="train" aria-label="Jump to a project"></nav>
+      </div>
+    </section>
 
     <!-- 3 × 3 grid -->
     <section id="work" class="grid" aria-label="Projects"></section>
@@ -64,7 +95,7 @@
       <div class="footer__col">
         <h3>This site</h3>
         <ul>
-          <li><a href="#featured">Featured</a></li>
+          <li><a href="#about">About</a></li>
           <li><a href="#work">Portfolio</a></li>
           <li><a href="#toolbox">Toolbox</a></li>
         </ul>
@@ -86,7 +117,7 @@
   </footer>
 
   <noscript>
-    <p class="wrap">This page lists projects with JavaScript. Without it: <a href="https://dhilipkumar99.github.io/bridgeatlas/">BridgeAtlas</a> · <a href="https://calplans.cic-dc.com/">VisiHealth</a></p>
+    <p class="wrap">This page lists projects with JavaScript. Without it: <a href="https://dhilipkumar99.github.io/bridgeatlas/">BridgeAtlas</a> · <a href="https://calplans.cic-dc.com/">VisiHealth</a> · <a href="https://dhilipkumar99.github.io/brainiact/">Brainiact</a> · <a href="https://dhilipkumar99.github.io/understandingfood/">UnderstandingFood</a> · <a href="https://dhilipkumar99.github.io/ligandbrain/">LigandBrain</a> · <a href="https://dhilipkumar99.github.io/prolocbrain/">ProLocBrain</a> · <a href="https://dhilipkumar99.github.io/SynapseSimulator/">SynapseSimulator</a> · <a href="https://jonestown.vercel.app/">Jonestown</a> · <a href="https://dhilipkumar99.github.io/dnd3d/">BuildingIn3D</a></p>
   </noscript>
 
   <script src="js/projects.js"></script>
