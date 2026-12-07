@@ -68,7 +68,7 @@ window.SITE = {
       id: "buildingin3d",
       title: "BuildingIn3D",
       url: "https://dhilipkumar99.github.io/dnd3d/",
-      blurb: "Turns top-down floor plans and terrain maps into 3D particle battle maps.",
+      blurb: "Turns top-down floor plans and terrain maps into 3D maps.",
     },
   ],
 

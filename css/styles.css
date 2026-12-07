@@ -111,8 +111,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   transition: transform .3s;
 }
 .logo:hover { transform: rotate(-4deg) scale(1.03); }
-.logo__name { font: 700 24px/1 var(--f-geo); letter-spacing: -.01em; }
-.logo__role { margin-top: 5px; font: 700 10px/1.15 var(--f-type); text-align: center; }
+.logo__name { text-align: center; font: 700 26px/1 var(--f-geo); letter-spacing: -.01em; }
 
 /* ==========================================================================
    Hero: the profile card's shape at full width. Rounded shoulder, side tab,
@@ -155,17 +154,20 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .hero__name {
   margin: 0;
-  font: 700 clamp(76px, 12vw, 148px)/.86 var(--f-geo);
+  font: 700 clamp(76px, 11vw, 132px)/.86 var(--f-geo);
   letter-spacing: -.035em;
   color: var(--indigo-deep);
 }
 .hero__lead {
-  max-width: 34ch;
-  margin: 26px 0 0;
-  font: 400 18px/1.5 var(--f-type);
+  max-width: 52ch;
+  margin: 20px 0 0;
+  font: 400 17px/1.5 var(--f-type);
   color: #2c3059;
   text-wrap: pretty;
 }
+
+.hero__lead a { text-decoration: underline; text-underline-offset: 3px; }
+.hero__lead a:hover { color: var(--indigo); }
 
 /* profile card */
 .card {
@@ -408,6 +410,10 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* ==========================================================================
    Responsive
    ========================================================================== */
+@media (max-width: 1060px) {
+  .hero__panel::before { display: none; }
+}
+
 @media (max-width: 860px) {
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero__panel { gap: 44px; }
@@ -416,7 +422,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 @media (max-width: 720px) {
   .hero__panel { grid-template-columns: 1fr; justify-items: start; gap: 40px; padding: 64px 36px 48px; border-top-left-radius: 6rem; }
   .hero__intro { order: -1; }
-  .hero__panel::before { display: none; }
   .card { justify-self: center; }
 }
 

@@ -8,7 +8,7 @@
   const prettyUrl = (url) => url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
 
   /* ---------- simple bindings ---------- */
-  const values = { ...S, firstName: S.name.split(" ")[0].toLowerCase() };
+  const values = S;
   document.querySelectorAll("[data-bind]").forEach((el) => (el.textContent = values[el.dataset.bind] ?? ""));
   document.querySelectorAll("[data-bind-href]").forEach((el) => {
     const v = values[el.dataset.bindHref];
