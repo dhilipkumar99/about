@@ -61,7 +61,7 @@
           <i>⋮</i>
           <span class="star">✰</span>
         </span>
-        <img class="page" src="${esc(p.shot || `assets/shots/${p.id}.jpg`)}" alt="" width="1000" height="575" loading="lazy" />
+        <img class="page" src="${esc(p.shot || `assets/shots/${p.id}.jpg?v=2`)}" alt="" width="1000" height="575" loading="lazy" />
       </span>
       <span class="project__title">${esc(p.title)}</span>
       <span class="project__blurb">${esc(p.blurb)}</span>
