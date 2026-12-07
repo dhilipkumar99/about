@@ -52,7 +52,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .wrap { width: min(var(--wrap), 100% - 32px); margin-inline: auto; }
 
-/* ---------- monogram circle (top-left + footer) ---------- */
+/* ---------- monogram circle (top-left) ---------- */
 .mono {
   display: inline-grid;
   place-items: center;
@@ -62,7 +62,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   letter-spacing: .02em;
 }
 .mono--sm { width: 34px; height: 34px; color: #9b978d; font-size: 13px; }
-.mono--lg { width: 70px; height: 70px; font-size: 24px; color: #d9d4c8; }
 
 /* ==========================================================================
    Paper strip + masthead
@@ -384,7 +383,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .footer__inner {
   display: grid;
-  grid-template-columns: repeat(3, auto) 1fr;
+  grid-template-columns: repeat(3, auto);
+  justify-content: start;
   gap: 0;
   padding: 26px 0 28px;
 }
@@ -393,12 +393,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .footer h3 { margin: 0 0 4px; font: 700 11px/1.6 var(--f-type); color: #ddd8cd; }
 .footer li { line-height: 1.6; }
 .footer a:hover { color: var(--coral); }
-.footer__badges { display: flex; align-items: center; justify-content: flex-end; gap: 16px; }
-.footer__stamp {
-  font: 700 22px/.95 var(--f-cond);
-  color: #fff;
-  letter-spacing: .02em;
-}
 .footer__legal {
   padding: 10px 0 14px;
   margin-block: 0;
@@ -443,7 +437,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 
   .footer__inner { grid-template-columns: 1fr 1fr; gap: 20px; }
   .footer__col { border: 0; margin: 0; padding: 0; }
-  .footer__badges { justify-content: flex-start; }
 }
 
 @media (max-width: 600px) {
